@@ -25,4 +25,4 @@
 ## 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/darshini-darshini
-- Email: ddarshini804@gmail.com
+- Email: darshini.1si24ad015@gmail.com
